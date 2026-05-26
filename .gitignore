@@ -1,0 +1,9 @@
+tmp/
+
+*.DS_Store
+
+*.html_old
+
+*.db
+
+*.png_backup
